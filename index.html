@@ -1,0 +1,317 @@
+[1:57 am, 9/5/2026] Nirmal Anand Bhatt: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVYA Political App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-orange: #f58220;
+            --dark-orange: #e67300;
+            --bg-light: #fff9f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 450px;
+  …
+[7:03 pm, 9/5/2026] Nirmal Anand Bhatt: <!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhand Vishwa Yuva Archana</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bhagwa: #FF9933;
+            --dark-bhagwa: #e67e22;
+            --bg-soft: #fffaf0;
+        }
+       
+        body { font-family: 'Arial', sans-serif; margin: 0; background: var(--bg-soft); position: relative; }
+       
+        /* Background Logo Watermark */
+        .watermark {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            width: 80%; height: 80%;
+            background-image: url('https://lh3.googleusercontent.com/pw/AP1GczPrO93v6fP-C3r-UeD6F9q8E9lZ5j5U4Z4L0G8X9C3V7B6N5M4A3S2D1F0G9H8J7K6L5M4N3B2V1C0X=w1024-h1024-s-no-gm?authuser=0'), url('https://input-re-backend.s3.us-west-2.amazonaws.com/679a0b162608466e8f49557b4457e4e1.png');
+            background-repeat: no-repeat; background-position: center;
+            background-size: contain; opacity: 0.08; z-index: -1; pointer-events: none;
+        }
+
+        .container { max-width: 500px; margin: 20px auto; background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); border-top: 8px solid var(--bhagwa); position: relative; z-index: 1; }
+        .party-name { text-align: center; color: var(--bhagwa); font-size: 28px; font-weight: bold; margin: 15px 0; }
+       
+        /* Logo Header */
+        .logo-header { width: 140px; height: 140px; margin: 0 auto; border-radius: 50%; border: 4px solid var(--bhagwa); overflow: hidden; background: white; }
+        .logo-header img { width: 100%; height: 100%; object-fit: cover; }
+
+        input, button, textarea { width: 100%; padding: 14px; margin: 10px 0; border-radius: 10px; border: 2px solid #eee; box-sizing: border-box; font-size: 16px; outline: none; }
+        button { background: var(--bhagwa); color: white; font-weight: bold; cursor: pointer; border: none; transition: 0.3s; }
+        button:hover { background: var(--dark-bhagwa); transform: translateY(-2px); }
+
+        /* ID Card Design */
+        #downloadArea { padding: 10px; background: white; border-radius: 15px; }
+        .id-card {
+            width: 100%; background: #fff; border: 4px solid var(--bhagwa); border-radius: 15px;
+            padding: 20px; position: relative; overflow: hidden; box-sizing: border-box;
+        }
+        .card-bg-logo {
+            position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            width: 200px; height: 200px; opacity: 0.12; z-index: 0;
+        }
+        .card-content { position: relative; z-index: 1; display: flex; align-items: center; gap: 20px; }
+        .card-photo { width: 110px; height: 140px; border: 3px solid var(--bhagwa); object-fit: cover; border-radius: 8px; background: #f9f9f9; }
+        .serial-tag { background: var(--bhagwa); color: white; padding: 10px; text-align: center; font-weight: bold; border-radius: 8px; margin-top: 15px; font-size: 20px; position: relative; z-index: 1; }
+
+        .notice-board { background: #fff3e0; border-left: 6px solid var(--bhagwa); padding: 15px; margin-bottom: 20px; border-radius: 8px; text-align: left; }
+        .notice-line { margin-bottom: 8px; font-size: 15px; color: #444; font-weight: 600; border-bottom: 1px solid rgba(255, 153, 51, 0.2); padding-bottom: 4px; }
+       
+        .hidden { display: none; }
+        .admin-section { background:#fff8f1; padding:15px; border-radius:15px; margin-bottom:20px; border: 1px solid #ffe0b2; }
+        table { width: 100%; border-collapse: collapse; font-size: 12px; background: white; margin-top: 10px; }
+        th, td { border: 1px solid #ffe0b2; padding: 8px; text-align: left; }
+        th { background: var(--bhagwa); color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="watermark"></div>
+
+    <!-- REGISTRATION -->
+    <div id="regPage" class="container">
+        <div class="logo-header">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczPrO93v6fP-C3r-UeD6F9q8E9lZ5j5U4Z4L0G8X9C3V7B6N5M4A3S2D1F0G9H8J7K6L5M4N3B2V1C0X=w1024-h1024-s-no-gm?authuser=0">
+        </div>
+        <div class="party-name">????? ????? ???? ??????</div>
+        <h3 align="center" style="color:var(--dark-bhagwa);">??????? ???????</h3>
+        <p style="font-size: 12px; color: #666; text-align: center;">???? ???? ????? ????</p>
+        <input type="file" id="uPhoto" accept="image/*">
+        <input type="text" id="uName" placeholder="???? ???">
+        <input type="text" id="uFather" placeholder="???? ?? ???">
+        <input type="email" id="uEmail" placeholder="???? ????">
+        <input type="tel" id="uPhone" placeholder="?????? ????">
+        <input type="text" id="uLoc" placeholder="????? (????/???)">
+        <button onclick="register()">Register Now</button>
+        <p align="center">Already Member? <a href="#" onclick="showPage('loginPage')" style="color:var(--bhagwa);">Login</a></p>
+        <button style="background: #333;" onclick="showPage('adminLogin')">Admin Access</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashPage" class="container hidden">
+        <div class="party-name">????? ????? ???? ??????</div>
+        <div class="notice-board" id="memberNotice"></div>
+       
+        <div id="downloadArea">
+            <div class="id-card">
+                <img src="https://lh3.googleusercontent.com/pw/AP1GczPrO93v6fP-C3r-UeD6F9q8E9lZ5j5U4Z4L0G8X9C3V7B6N5M4A3S2D1F0G9H8J7K6L5M4N3B2V1C0X=w1024-h1024-s-no-gm?authuser=0" class="card-bg-logo">
+                <div class="card-content">
+                    <img id="cardImg" class="card-photo">
+                    <div style="font-size:16px; color: #222;">
+                        <div style="color:var(--bhagwa); font-weight:bold; font-size:18px;">IDENTITY CARD</div>
+                        <br><b>???:</b> <span id="cName"></span>
+                        <br><b>????:</b> <span id="cFather"></span>
+                        <br><b>?????:</b> <span id="cLoc"></span>
+                    </div>
+                </div>
+                <div class="serial-tag" id="cSerial"></div>
+            </div>
+        </div>
+        <button style="background: #2e7d32; margin-top:20px;" onclick="downloadCard()">Download Card (PNG)</button>
+        <button style="background: #757575;" onclick="location.reload()">Logout</button>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div id="adminPanel" class="container hidden" style="max-width: 95%;">
+        <div class="party-name">Master Control Panel</div>
+        <div class="admin-section">
+            <h4>Notice Board (6 Point Update)</h4>
+            <div id="noticeInputs">
+                <input type="text" class="nLine" placeholder="Line 1">
+                <input type="text" class="nLine" placeholder="Line 2">
+                <input type="text" class="nLine" placeholder="Line 3">
+                <input type="text" class="nLine" placeholder="Line 4">
+                <input type="text" class="nLine" placeholder="Line 5">
+                <input type="text" class="nLine" placeholder="Line 6">
+            </div>
+            <button onclick="saveNotices()">Update All Notices</button>
+        </div>
+        
+        <h3>Registered Members</h3>
+        <div style="overflow-x:auto;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Photo</th>
+                        <th>ID (Serial)</th>
+                        <th>Name</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="mList"></tbody>
+            </table>
+        </div>
+        <br>
+        <button onclick="location.reload()">Exit Admin</button>
+    </div>
+
+    <!-- LOGIN PAGES -->
+    <div id="loginPage" class="container hidden">
+        <div class="party-name">????? ????? ???? ??????</div>
+        <input type="email" id="lEmail" placeholder="Enter Registered Email">
+        <button onclick="login()">Member Login</button>
+        <button style="background:#999;" onclick="showPage('regPage')">Back</button>
+    </div>
+
+    <div id="adminLogin" class="container hidden">
+        <div class="party-name">Admin Login</div>
+        <input type="text" id="admUser" placeholder="Username">
+        <input type="password" id="admPass" placeholder="Password">
+        <button onclick="admCheck()">Login Admin</button>
+        <button style="background:#999;" onclick="showPage('regPage')">Back</button>
+    </div>
+
+    <script>
+        // Global Data Load
+        let members = JSON.parse(localStorage.getItem('avya_members')) || [];
+        let notices = JSON.parse(localStorage.getItem('avya_notices')) || ["???? ?????? ??!", "???? ??????? ????? ??????? ?????"];
+        let adminPass = localStorage.getItem('avya_admin_pass') || "admin@123";
+
+        function showPage(id) {
+            document.querySelectorAll('.container').forEach(c => c.classList.add('hidden'));
+            document.getElementById(id).classList.remove('hidden');
+        }
+
+        async function register() {
+            const name = document.getElementById('uName').value;
+            const email = document.getElementById('uEmail').value;
+            const photoFile = document.getElementById('uPhoto').files[0];
+
+            if(!photoFile || !email || !name) { 
+                alert("????? ??? ??????? ???? ?? ???? ????? ????!"); 
+                return; 
+            }
+
+            const reader = new FileReader();
+            reader.readAsDataURL(photoFile);
+            reader.onload = () => {
+                // Get fresh list before adding
+                members = JSON.parse(localStorage.getItem('avya_members')) || [];
+                
+                const serialNum = (members.length + 1).toString().padStart(6, '0');
+                const newMember = {
+                    serial: "AVYA-" + serialNum,
+                    name: name,
+                    father: document.getElementById('uFather').value,
+                    email: email,
+                    phone: document.getElementById('uPhone').value,
+                    loc: document.getElementById('uLoc').value,
+                    photo: reader.result
+                };
+
+                members.push(newMember);
+                localStorage.setItem('avya_members', JSON.stringify(members));
+                alert("??????? ???! ???? ID: AVYA-" + serialNum);
+                location.reload();
+            };
+        }
+
+        function login() {
+            const emailInput = document.getElementById('lEmail').value;
+            const m = members.find(u => u.email.toLowerCase() === emailInput.toLowerCase());
+            
+            if(m) {
+                document.getElementById('cName').innerText = m.name;
+                document.getElementById('cFather').innerText = m.father;
+                document.getElementById('cLoc').innerText = m.loc;
+                document.getElementById('cSerial').innerText = m.serial;
+                document.getElementById('cardImg').src = m.photo;
+                
+                const nb = document.getElementById('memberNotice');
+                nb.innerHTML = "<b>???? ???????:</b><br>";
+                notices.forEach(line => { 
+                    if(line && line.trim()) nb.innerHTML += <div class="notice-line">? ${line}</div>; 
+                });
+                showPage('dashPage');
+            } else { 
+                alert("?? ???? ??????? ???? ??!"); 
+            }
+        }
+
+        function downloadCard() {
+            const area = document.getElementById('downloadArea');
+            html2canvas(area, { scale: 2, useCORS: true }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'AVYA_Identity_Card.png';
+                link.href = canvas.toDataURL();
+                link.click();
+            });
+        }
+
+        function admCheck() {
+            const user = document.getElementById('admUser').value;
+            const pass = document.getElementById('admPass').value;
+            if(user === "NB200209" && pass === adminPass) {
+                loadAdmin(); 
+                showPage('adminPanel');
+            } else { 
+                alert("??? ??????? ?? ???????!"); 
+            }
+        }
+
+        function saveNotices() {
+            const inputs = document.querySelectorAll('.nLine');
+            const newNotices = Array.from(inputs).map(i => i.value);
+            localStorage.setItem('avya_notices', JSON.stringify(newNotices));
+            notices = newNotices;
+            alert("????? ????? ????? ?? ???!");
+        }
+
+        function loadAdmin() {
+            // Always get latest data from storage
+            members = JSON.parse(localStorage.getItem('avya_members')) || [];
+            const list = document.getElementById('mList'); 
+            list.innerHTML = "";
+            
+            members.forEach((m, i) => {
+                const row = `<tr>
+                    <td><img src="${m.photo}" width="40" height="40" style="border-radius:4px; object-fit:cover;"></td>
+                    <td><b>${m.serial}</b></td>
+                    <td>${m.name}</td>
+                    <td>${m.phone}</td>
+                    <td>${m.email}</td>
+                    <td><button style="background:red; padding:5px 10px; font-size:12px; width:auto;" onclick="removeM(${i})">?????</button></td>
+                </tr>`;
+                list.innerHTML += row;
+            });
+
+            // Load existing notices into inputs
+            const inputs = document.querySelectorAll('.nLine');
+            notices.forEach((line, i) => { 
+                if(inputs[i]) inputs[i].value = line; 
+            });
+        }
+
+        function removeM(index) { 
+            if(confirm("???? ?? ???? ?? ????? ?? ????? ????? ????")) { 
+                members.splice(index, 1); 
+                localStorage.setItem('avya_members', JSON.stringify(members)); 
+                loadAdmin(); 
+            } 
+        }
+    </script>
+</body>
+</html>
